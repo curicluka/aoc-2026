@@ -1,0 +1,12 @@
+# Puzzle inputs — AoC asks not to share them
+input*.txt
+inputs/
+**/input*.txt
+
+# Secrets (AoC session cookie)
+.env
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
